@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyudaEnCasaPR | Contacto</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&amp;display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ 
+  <header>
+    <div class="marca">
+      <img class="logo" src="Images/Site_logo2.png" alt="Logo">
+      <h1>AyudaEnCasaPR</h1>
+    </div>
+     <nav>
+      <a href="index.html#inicio">Inicio</a>
+      <a href="about.html#about">Sobre nosotros</a>
+      <a href="Servicios.html#servicios">Servicios</a>
+      <a href="Contacto.html#contacto">Contacto</a>
+      <a href="LogIn.html#Login">Iniciar sesión</a>
+      <a href="signup.html#signup">Registro</a>
+    </nav>
+  </header>
+
+
+  <section id="contacto">
+    <div class="contacto-grid">
+
+      <img src="Images/repairman.jpg" alt="Técnico de mantenimiento  en acción" class="contacto-imagen">
+
+      <form id="formulario" class="contacto-form" action="#" method="post">
+        <p class="etiqueta">Comienza aquí</p>
+        <h2>Encuentra al profesional ideal para tus reparaciones en casa</h2>
+
+        <select name="servicio" required>
+          <option value="">¿Qué servicio necesitas?*</option>
+          <option value="electricista">Electricista</option>
+          <option value="plomero">Plomero</option>
+          <option value="handyman">Handyman</option>
+          <option value="jardinero">Jardinero</option>
+        </select>
+
+        <input type="text" name="problema" placeholder="Explícanos brevemente el problema que tienes*" required>
+        <input type="text" name="direccion" placeholder="Dirección donde necesitas el servicio*" required>
+       <input type="text" id="nombre" name="nombre" placeholder="Nombre y apellido*" required>
+        <input type="tel" name="telefono" placeholder="Número de teléfono*" required>
+        <input type="email" name="correo" placeholder="Correo*" required>
+
+        <p class="nota">Nota: la visita o cotización puede tener un cargo adicional, el cual es acreditable al valor del servicio en la mayoría de los casos.</p>
+
+        <label class="acepto">
+          <input type="checkbox" name="acepto" required>
+          <span>Acepto la <a href="about.html#about">Política de Privacidad</a> y los <a href="about.html#terminos">Términos y Condiciones</a>.</span>
+        </label>
+
+        <button type="submit">Enviar</button>
+
+        <p class="enlaces-legales">
+          <a href="about.html#about">Política de privacidad</a> | <a href="about.html#terminos">Términos de servicio</a>
+        </p>
+      </form>
+
+    </div>
+  </section>
+
+    <section class="footer" id="footer">
+    <table>
+  <tr>
+    <th>AyudaEnCasaPR</th>
+    <th>Servicios</th>
+  <th>Quick Links</th>
+  <th>Contactanos</th>
+  </tr>
+  <tr>
+    <td>Siguenos en las redes sociales</td>
+    <td>Servicio 24/7 </td>
+    <td><a href="about.html" target="_blank">Sobre Nosotros</a></td>
+    <td>AyudaEnCasaPR0745@gmail.com</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.facebook.com/" target="_blank">Facebook</a></td>
+    <td>Citas disponibles para el mismo dia</td>
+    <td><a href="Servicios.html" target="_blank">Servicios/Productos</a></td>
+    <td>+1 (800) 123-4567</td>
+  </tr>
+  <tr>
+    <td><a href="https://twitter.com/" target="_blank">Twitter</a></td>
+    <td>Rembolzo si justifica</td>
+    <td><a href="LogIn.html" target="_blank">Inicia Seccion</a></td>
+    <td>77 Harbor Walk Road,Fajardo, PR 00738</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.instagram.com/" target="_blank">Instagram</a></td>
+    <td>Rembolzo Completo</td>
+    <td><a href="signup.html" target="_blank">Registrate</a></td>
+    <td>56 Palmer Heights Blvd,Río Grande, PR 00745</td>
+  </tr>
+</table>
+</section>
+<script src="Script.js"></script>
+</body>
+</html>

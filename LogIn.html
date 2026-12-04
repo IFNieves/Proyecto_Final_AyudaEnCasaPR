@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyudaEnCasaPR | Iniciar sesión</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&amp;display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="marca">
+      <img class="logo" src="Images/Site_logo2.png" alt="Logo">
+      <h1>AyudaEnCasaPR</h1>
+    </div>
+      <nav>
+      <a href="index.html#inicio">Inicio</a>
+      <a href="about.html#about">Sobre nosotros</a>
+      <a href="Servicios.html#servicios">Servicios</a>
+      <a href="Contacto.html#contacto">Contacto</a>
+      <a href="LogIn.html#Login">Iniciar sesión</a>
+      <a href="signup.html#signup">Registro</a>
+    </nav>
+  </header>
+
+
+  <div class="hero" id="inicio">
+    <h2>Inicia sesión</h2>
+    <p>Entra a tu cuenta para ver los servicios disponibles.</p>
+  </div>
+
+  <section id="login">
+    <form id="formulario-login" class="contacto-form" action="#" method="post">
+      <input type="email" id="correo" name="correo" placeholder="Correo electrónico*" required>
+      <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña*" required>
+      <input type="password" id="confirmar" name="confirmar" placeholder="Confirmar contraseña*" required>
+
+      <button type="submit">Iniciar sesión</button>
+
+      <p class="enlaces-legales">
+        ¿No tienes cuenta? <a href="registro.html">Regístrate</a>
+      </p>
+    </form>
+  </section>
+
+    <section class="footer" id="footer">
+    <table>
+  <tr>
+    <th>AyudaEnCasaPR</th>
+    <th>Servicios</th>
+  <th>Quick Links</th>
+  <th>Contactanos</th>
+  </tr>
+  <tr>
+    <td>Siguenos en las redes sociales</td>
+    <td>Servicio 24/7 </td>
+    <td><a href="about.html" target="_blank">Sobre Nosotros</a></td>
+    <td>AyudaEnCasaPR0745@gmail.com</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.facebook.com/" target="_blank">Facebook</a></td>
+    <td>Citas disponibles para el mismo dia</td>
+    <td><a href="Servicios.html" target="_blank">Servicios/Productos</a></td>
+    <td>+1 (800) 123-4567</td>
+  </tr>
+  <tr>
+    <td><a href="https://twitter.com/" target="_blank">Twitter</a></td>
+    <td>Rembolzo si justifica</td>
+    <td><a href="LogIn.html" target="_blank">Inicia Seccion</a></td>
+    <td>77 Harbor Walk Road,Fajardo, PR 00738</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.instagram.com/" target="_blank">Instagram</a></td>
+    <td>Rembolzo Completo</td>
+    <td><a href="signup.html" target="_blank">Registrate</a></td>
+    <td>56 Palmer Heights Blvd,Río Grande, PR 00745</td>
+  </tr>
+</table>
+</section>
+  <script>
+    document.getElementById('formulario-login').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+
+      var contrasena = document.getElementById('contrasena').value;
+      var confirmar = document.getElementById('confirmar').value;
+
+      if (contrasena !== confirmar) {
+        alert('Las contraseñas no coinciden. Vuelve a escribirlas.');
+        return;
+      }
+
+      window.location.href = 'servicios.html';
+    });
+  </script>
+</body>
+</html>

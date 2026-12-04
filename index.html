@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&amp;display=swap" rel="stylesheet">
-
+    
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,9 +19,12 @@
       <h1>AyudaEnCasaPR</h1>
     </div>
     <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#contacto">Contacto</a>
+      <a href="index.html#inicio">Inicio</a>
+      <a href="about.html#about">Sobre nosotros</a>
+      <a href="Servicios.html#servicios">Servicios</a>
+      <a href="Contacto.html#contacto">Contacto</a>
+      <a href="LogIn.html#Login">Iniciar sesión</a>
+      <a href="signup.html#signup">Registro</a>
     </nav>
   </header>
 
@@ -92,8 +95,8 @@ Solo debes llenar nuestro formulario y nos encargaremos de que en minutos seas c
 
   <section id="contacto">
     <h2>Solicita tu servicio</h2>
-    <form action="#" method="post">
-      <input type="text" name="nombre" placeholder="Tu nombre" required>
+   <form id="formulario" action="#" method="post">
+       <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
       <input type="email" name="correo" placeholder="Tu correo" required>
       <textarea name="mensaje" rows="4" placeholder="¿Qué necesitas?" required></textarea>
       <button type="submit">Enviar</button>
@@ -111,28 +114,29 @@ Solo debes llenar nuestro formulario y nos encargaremos de que en minutos seas c
   <tr>
     <td>Siguenos en las redes sociales</td>
     <td>Servicio 24/7 </td>
-    <td><a href="index.html" target="_blank">Sobre Nosotros</a></td>
+    <td><a href="about.html" target="_blank">Sobre Nosotros</a></td>
     <td>AyudaEnCasaPR0745@gmail.com</td>
   </tr>
   <tr>
     <td><a href="https://www.facebook.com/" target="_blank">Facebook</a></td>
     <td>Citas disponibles para el mismo dia</td>
-    <td><a href="index.html" target="_blank">Servicios/Productos</a></td>
+    <td><a href="Servicios.html" target="_blank">Servicios/Productos</a></td>
     <td>+1 (800) 123-4567</td>
   </tr>
   <tr>
     <td><a href="https://twitter.com/" target="_blank">Twitter</a></td>
     <td>Rembolzo si justifica</td>
-    <td><a href="index.html" target="_blank">Inicia Seccion</a></td>
+    <td><a href="LogIn.html" target="_blank">Inicia Seccion</a></td>
     <td>77 Harbor Walk Road,Fajardo, PR 00738</td>
   </tr>
   <tr>
     <td><a href="https://www.instagram.com/" target="_blank">Instagram</a></td>
     <td>Rembolzo Completo</td>
-    <td><a href="index.html" target="_blank">Registrate</a></td>
+    <td><a href="signup.html" target="_blank">Registrate</a></td>
     <td>56 Palmer Heights Blvd,Río Grande, PR 00745</td>
   </tr>
 </table>
 </section>
+<script src="Script.js" defer></script>
 </body>
 </html>

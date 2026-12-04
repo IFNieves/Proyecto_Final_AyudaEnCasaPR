@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyudaEnCasaPR | Registro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&amp;display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <header>
+    <div class="marca">
+      <img class="logo" src="Images/Site_logo2.png" alt="Logo">
+      <h1>AyudaEnCasaPR</h1>
+    </div>
+     <nav>
+      <a href="index.html#inicio">Inicio</a>
+      <a href="about.html#about">Sobre nosotros</a>
+      <a href="Servicios.html#servicios">Servicios</a>
+      <a href="Contacto.html#contacto">Contacto</a>
+      <a href="LogIn.html#Login">Iniciar sesión</a>
+      <a href="signup.html#signup">Registro</a>
+    </nav>
+  </header>
+
+
+  <div class="hero" id="inicio">
+    <h2>Crea tu cuenta</h2>
+    <p>Regístrate para guardar tus datos y solicitar servicios más rápido.</p>
+  </div>
+
+  <section id="registro">
+    <form id="formulario-registro" class="contacto-form" action="#" method="post">
+      <h2>Información personal</h2>
+
+      <input type="text" name="nombre" placeholder="Nombre*" required>
+      <input type="text" name="apellido" placeholder="Apellido*" required>
+      <input type="date" name="nacimiento" title="Fecha de nacimiento*" required>
+      <input type="email" name="correo" placeholder="Correo electrónico*" required>
+      <input type="tel" name="telefono" placeholder="Número de teléfono*" required>
+      <input type="text" name="direccion" placeholder="Dirección*" required>
+
+      <select name="pueblo" required>
+        <option value="">Selecciona tu pueblo*</option>
+        <option value="fajardo">Fajardo</option>
+        <option value="rio-grande">Río Grande</option>
+        <option value="luquillo">Luquillo</option>
+        <option value="ceiba">Ceiba</option>
+        <option value="canovanas">Canóvanas</option>
+        <option value="humacao">Humacao</option>
+        <option value="otro">Otro</option>
+      </select>
+
+      <h2>Contraseña</h2>
+
+      <input type="password" name="contrasena" placeholder="Contraseña*" required>
+      <input type="password" name="confirmar" placeholder="Confirmar contraseña*" required>
+
+      <label class="acepto">
+        <input type="checkbox" name="acepto" required>
+        <span>Acepto la <a href="#">Política de Privacidad</a> y los <a href="#">Términos y Condiciones</a>.</span>
+      </label>
+
+      <button type="submit">Crear cuenta</button>
+
+      <p class="enlaces-legales">
+        ¿Ya tienes cuenta? <a href="LogIn.html">Inicia sesión</a>
+      </p>
+    </form>
+  </section>
+
+    <section class="footer" id="footer">
+    <table>
+  <tr>
+    <th>AyudaEnCasaPR</th>
+    <th>Servicios</th>
+  <th>Quick Links</th>
+  <th>Contactanos</th>
+  </tr>
+  <tr>
+    <td>Siguenos en las redes sociales</td>
+    <td>Servicio 24/7 </td>
+    <td><a href="about.html" target="_blank">Sobre Nosotros</a></td>
+    <td>AyudaEnCasaPR0745@gmail.com</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.facebook.com/" target="_blank">Facebook</a></td>
+    <td>Citas disponibles para el mismo dia</td>
+    <td><a href="Servicios.html" target="_blank">Servicios/Productos</a></td>
+    <td>+1 (800) 123-4567</td>
+  </tr>
+  <tr>
+    <td><a href="https://twitter.com/" target="_blank">Twitter</a></td>
+    <td>Rembolzo si justifica</td>
+    <td><a href="LogIn.html" target="_blank">Inicia Seccion</a></td>
+    <td>77 Harbor Walk Road,Fajardo, PR 00738</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.instagram.com/" target="_blank">Instagram</a></td>
+    <td>Rembolzo Completo</td>
+    <td><a href="signup.html" target="_blank">Registrate</a></td>
+    <td>56 Palmer Heights Blvd,Río Grande, PR 00745</td>
+  </tr>
+</table>
+</section>
+ <script>
+    document.getElementById('formulario-registro').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+      window.location.href = 'index.html';
+    });
+  </script>
+</body>
+</html>
